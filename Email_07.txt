@@ -1,0 +1,18 @@
+Email ID: 07
+Source: Simulated email
+
+From: billing@invoice-services.example
+Subject: Outstanding invoice
+
+Dear Customer,
+
+Please review the attached invoice regarding
+your outstanding payment.
+
+Attachment: Invoice_2026.zip
+
+Regards,
+Billing Department
+
+Note: Attachment name is simulated.
+No actual attachment is included.

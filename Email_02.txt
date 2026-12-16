@@ -1,0 +1,18 @@
+Email ID: 02
+Source: Simulated email
+
+From: recruitment@career-offers.example
+Subject: Internship selection confirmed
+
+Dear Candidate,
+
+Congratulations! You have been selected for our
+paid internship program.
+
+A registration fee of Rs. 999 is required to
+confirm your internship position.
+
+[Payment link removed]
+
+Regards,
+Recruitment Team

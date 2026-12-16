@@ -1,0 +1,17 @@
+Email ID: 04
+Source: Simulated email
+
+From: admin@password-renewal.example
+Subject: Password expiration alert
+
+Dear User,
+
+Your account password expires today.
+
+The message requests that you update your
+credentials to avoid losing account access.
+
+[Password update link removed]
+
+Regards,
+IT Support Team

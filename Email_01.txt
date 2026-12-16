@@ -1,0 +1,16 @@
+Email ID: 01
+Source: Simulated email
+
+From: security@bank-verify.example
+Subject: Account suspension notice
+
+Dear Customer,
+
+Your bank account requires immediate verification.
+Failure to verify within 24 hours may result in
+account suspension.
+
+[Verification link removed]
+
+Regards,
+Bank Security Team

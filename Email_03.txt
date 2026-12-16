@@ -1,0 +1,17 @@
+Email ID: 03
+Source: Simulated email
+
+From: support@shopping-refund.example
+Subject: Refund pending
+
+Dear Customer,
+
+Your refund of Rs. 2,499 is pending.
+
+The message requests your banking information
+to complete the refund process.
+
+[Refund link removed]
+
+Regards,
+Customer Support

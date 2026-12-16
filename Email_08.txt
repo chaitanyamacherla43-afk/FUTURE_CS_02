@@ -1,0 +1,16 @@
+Email ID: 08
+Source: Simulated email
+
+From: alerts@account-services.example
+Subject: Unrecognized login attempt
+
+Hello,
+
+We detected an unfamiliar login attempt
+on your account.
+
+Please review your recent account activity
+through your official account dashboard.
+
+Regards,
+Account Security Team

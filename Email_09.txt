@@ -1,0 +1,16 @@
+Email ID: 09
+Source: Simulated email
+
+From: notifications@code-platform.example
+Subject: Repository successfully created
+
+Hello,
+
+Your repository FUTURE_CS_02 has been
+successfully created.
+
+You can manage your repository through
+your account dashboard.
+
+Thank you,
+Platform Team

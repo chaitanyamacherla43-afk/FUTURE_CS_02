@@ -1,0 +1,18 @@
+Email ID: 05
+Source: Simulated email
+
+From: rewards@global-prize.example
+Subject: Congratulations! You won Rs. 50,000
+
+Dear Winner,
+
+You have been selected as the winner of our
+international rewards program.
+
+A processing fee is requested before the
+prize can be released.
+
+[Claim link removed]
+
+Regards,
+Rewards Department

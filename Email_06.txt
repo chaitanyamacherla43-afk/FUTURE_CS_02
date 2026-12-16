@@ -1,0 +1,15 @@
+Email ID: 06
+Source: Simulated email
+
+From: accounts@business-services.example
+Subject: Updated payment details
+
+Hello,
+
+Our company bank account details have changed.
+
+Please confirm the updated payment information
+before processing the outstanding invoice.
+
+Regards,
+Accounts Department

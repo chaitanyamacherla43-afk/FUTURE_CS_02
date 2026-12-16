@@ -1,0 +1,16 @@
+Email ID: 10
+Source: Simulated email
+
+From: academic@university.example
+Subject: Updated class timetable
+
+Dear Students,
+
+The revised class timetable is now available
+on the official student portal.
+
+Please refer to the portal for your updated
+class schedule.
+
+Regards,
+Academic Department
